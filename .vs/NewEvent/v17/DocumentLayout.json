@@ -1,0 +1,566 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\areas\\admin\\controllers\\workercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:areas\\admin\\controllers\\workercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\utilities\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:utilities\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Migrations\\20260121194309_Simulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260121194309_Simulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\utilities\\extensions\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:utilities\\extensions\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\areas\\admin\\viewmodels\\createworkervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:areas\\admin\\viewmodels\\createworkervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\areas\\admin\\views\\worker\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:areas\\admin\\views\\worker\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\areas\\admin\\views\\worker\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:areas\\admin\\views\\worker\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\areas\\admin\\views\\worker\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:areas\\admin\\views\\worker\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\areas\\admin\\viewmodels\\updateworkervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:areas\\admin\\viewmodels\\updateworkervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\utilities\\enums\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:utilities\\enums\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\migrations\\20260121140322_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:migrations\\20260121140322_login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|c:\\users\\silent telecomp\\desktop\\newevent-master\\newevent-master\\migrations\\20260121105034_newevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0E48BCE-E0EB-4750-96DA-FCD53139FE41}|NewEvent.csproj|solutionrelative:migrations\\20260121105034_newevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Utilities\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "Utilities\\Enums\\UserRole.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Utilities\\Enums\\UserRole.cs",
+              "RelativeToolTip": "Utilities\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:28:56.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T14:26:10.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T14:25:57.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Models\\AppUser.cs",
+              "RelativeToolTip": "Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:00:04.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T10:27:25.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAowFwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:21:57.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorkerController.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Controllers\\WorkerController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\WorkerController.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Controllers\\WorkerController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\WorkerController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwBAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:20:26.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T10:18:40.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Models\\Worker.cs",
+              "RelativeDocumentMoniker": "Models\\Worker.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Models\\Worker.cs",
+              "RelativeToolTip": "Models\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T10:30:46.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterVm.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\ViewModels\\RegisterVm.cs",
+              "RelativeDocumentMoniker": "ViewModels\\RegisterVm.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\ViewModels\\RegisterVm.cs",
+              "RelativeToolTip": "ViewModels\\RegisterVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:20:52.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginVm.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\ViewModels\\LoginVm.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LoginVm.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\ViewModels\\LoginVm.cs",
+              "RelativeToolTip": "ViewModels\\LoginVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:21:20.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAYwDQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T10:11:44.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260121194309_Simulation.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Migrations\\20260121194309_Simulation.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260121194309_Simulation.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Migrations\\20260121194309_Simulation.cs",
+              "RelativeToolTip": "Migrations\\20260121194309_Simulation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T19:43:09.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAlwHsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T10:11:24.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20260121140322_Login.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Migrations\\20260121140322_Login.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260121140322_Login.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Migrations\\20260121140322_Login.cs",
+              "RelativeToolTip": "Migrations\\20260121140322_Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T14:03:22.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAnwIAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T10:10:56.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-21T10:40:33.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Validator.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Utilities\\Extensions\\Validator.cs",
+              "RelativeDocumentMoniker": "Utilities\\Extensions\\Validator.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Utilities\\Extensions\\Validator.cs",
+              "RelativeToolTip": "Utilities\\Extensions\\Validator.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T10:58:57.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAYwIoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T10:19:28.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateWorkerVm.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\ViewModels\\CreateWorkerVm.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\CreateWorkerVm.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\ViewModels\\CreateWorkerVm.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\CreateWorkerVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:18:00.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T10:11:11.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T10:10:26.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T10:28:13.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\Worker\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Worker\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\Worker\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Worker\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T12:10:53.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\Worker\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Worker\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\Worker\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Worker\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T13:35:05.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T12:22:56.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UpdateWorkerVm.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\ViewModels\\UpdateWorkerVm.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\UpdateWorkerVm.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\ViewModels\\UpdateWorkerVm.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\UpdateWorkerVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:19:37.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T10:19:52.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FileSize.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Utilities\\Enums\\FileSize.cs",
+              "RelativeDocumentMoniker": "Utilities\\Enums\\FileSize.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Utilities\\Enums\\FileSize.cs",
+              "RelativeToolTip": "Utilities\\Enums\\FileSize.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T11:00:21.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20260121105034_NewEvent.cs",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Migrations\\20260121105034_NewEvent.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260121105034_NewEvent.cs",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Migrations\\20260121105034_NewEvent.cs",
+              "RelativeToolTip": "Migrations\\20260121105034_NewEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T10:50:35.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACgBAAAAAAAAAADgvzQBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T10:20:54.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T10:20:10.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\Silent Telecomp\\Desktop\\NewEvent-master\\NewEvent-master\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-21T10:12:27.78Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

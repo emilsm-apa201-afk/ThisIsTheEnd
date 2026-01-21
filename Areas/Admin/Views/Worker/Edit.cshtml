@@ -1,0 +1,19 @@
+﻿@model UpdateWorkerVm
+<form method="post" enctype="multipart/form-data">
+    <div class="form-group">
+        <label asp-for="Name">Name</label>
+        <input asp-for="Name" class="form-control" placeholder="Name">
+        <span asp-validation-for="Name"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Designation">Designation</label>
+        <input asp-for="Designation" class="form-control" placeholder="Designation">
+        <span asp-validation-for="Designation"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="ImageFile">Image</label>
+        <input asp-for="ImageFile" class="form-control" placeholder="Image">
+        <span asp-validation-for="ImageFile"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
